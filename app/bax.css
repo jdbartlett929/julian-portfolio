@@ -249,9 +249,10 @@
     display: none;
   }
   .bax-panel {
+    left: 12px;
     right: 12px;
     bottom: 70px;
-    width: calc(100vw - 24px);
+    width: auto;
     height: calc(100dvh - 90px);
     max-height: 740px;
   }
