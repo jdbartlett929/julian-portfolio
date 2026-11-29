@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Julian Bartlett — engineering portfolio
 
-## Getting Started
+[Visit the portfolio](https://julian-portfolio-teal.vercel.app/)
 
-First, run the development server:
+A Next.js portfolio with six featured engineering case studies, a searchable 28-project collection, responsive navigation, and Bax AI.
 
-```bash
+## Bax AI
+
+Portfolio search works immediately from verified local notes. Visitors can optionally load Qwen2.5 1.5B through WebLLM for real, streaming generation on their device. There is no inference API, API key, or chat server. The first model download is about 1 GB and requires a compatible WebGPU browser. See [architecture and limitations](docs/BAX-AI.md).
+
+## Run and verify
+
+```sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm test
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Development and production builds automatically bundle the local AI worker. GitHub Actions runs the retrieval tests and production build on pushes and pull requests.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The active app lives in root `app/`; shared UI and evidence live in `src/components/` and `src/lib/`. Update project entries in `src/lib/projects.ts` and case studies in `src/lib/project-details.ts`. Keep outcome statements tied to verified runs, and distinguish local demos from running cloud services.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Featured addition: QueryScope
 
-## Learn More
+[Live SQL lab](https://queryscope-julian.vercel.app/) · [Source and tests](https://github.com/jdbartlett929/queryscope)
 
-To learn more about Next.js, take a look at the following resources:
+QueryScope runs real SQLite in a browser worker, with deterministic sample data, query plans, index experiments, and CSV export. Its project card uses a screenshot of the working application.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The existing GitHub repository is connected to the `julian-portfolio` Vercel project. Keep private `.env` files out of version control. `public/bax-ai-worker.js` is generated during each build.
