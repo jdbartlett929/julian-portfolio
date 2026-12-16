@@ -4,7 +4,7 @@ Bax AI has two clearly distinguished modes. Portfolio search ranks verified note
 
 ## Start and build
 
-`npm ci`, then `npm run dev`. `predev` and `prebuild` bundle `scripts/ai-worker-entry.mjs` with esbuild into `public/bax-ai-worker.js`. This generated file is ignored in Git and rebuilt by Vercel and CI. `npm test` checks retrieval, unsupported personal questions, and summary bounds. `npm run build` checks TypeScript and builds the six case study routes.
+`npm ci`, then `npm run dev`. `predev` and `prebuild` bundle `scripts/ai-worker-entry.mjs` with esbuild into `public/bax-ai-worker.js`. This generated file is ignored in Git and rebuilt by Vercel and CI. `npm test` checks retrieval, unsupported personal questions, and summary bounds. `npm run build` checks TypeScript and builds the case study routes.
 
 The active Next.js entry points are in root `app/`. Shared UI and project data live in `src/components/` and `src/lib/`. The original project also contains a legacy `src/app/` tree; Next.js uses the root `app/` tree.
 
@@ -19,7 +19,7 @@ The active Next.js entry points are in root `app/`. Shared UI and project data l
 
 ## Knowledge maintenance
 
-`src/lib/projects.ts` holds the complete project collection; `project-details.ts` holds the six curated case studies. `knowledge.ts` derives notes from those sources and separately defines education and work history. The TTI research role and personal drone implementation are intentionally distinct. Update the underlying evidence when adding measured results. Never silently upgrade a local demo or deployment template to a running cloud service.
+`src/lib/projects.ts` holds the complete project collection; `project-details.ts` holds the curated case studies. `knowledge.ts` derives notes from those sources and separately defines education and work history. The TTI research role and personal drone implementation are intentionally distinct. Update the underlying evidence when adding measured results. Never silently upgrade a local demo or deployment template to a running cloud service.
 
 ## Browser checks
 

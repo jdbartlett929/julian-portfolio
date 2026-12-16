@@ -12,6 +12,16 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "SourceTrail — AI Research Agent",
+    description:
+      "Ask a question across local project documents. SourceTrail plans searches, maps the excerpts they find, and drafts a cited brief with a Markdown checklist you can export.",
+    tech: ["TypeScript", "Next.js", "WebLLM", "WebGPU", "Qwen2.5"],
+    github: "https://github.com/jdbartlett929/sourcetrail-research",
+    live: "https://sourcetrail-research-julian.vercel.app/",
+    image: "/project-images/sourcetrail.jpg",
+    slug: "sourcetrail",
+  },
+  {
     title: "QueryScope — SQL Performance Lab",
     description:
       "Run real SQLite queries in a browser worker, inspect execution plans, and compare index performance against 50,000 reproducible sample orders. Includes joins, window functions, CSV export, and isolated index experiments.",

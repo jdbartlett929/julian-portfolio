@@ -2,7 +2,7 @@
 
 [Visit the portfolio](https://julian-portfolio-teal.vercel.app/)
 
-A Next.js portfolio with six featured engineering case studies, a searchable 28-project collection, responsive navigation, and Bax AI.
+A Next.js portfolio with seven featured engineering case studies, a searchable 29-project collection, responsive navigation, and Bax AI.
 
 ## Bax AI
 

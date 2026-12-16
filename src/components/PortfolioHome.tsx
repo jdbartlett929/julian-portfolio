@@ -123,13 +123,11 @@ export default function PortfolioHome() {
         <section id="projects" className="work-section wrap">
           <div className="section-heading">
             <div>
-              <p className="eyebrow">SELECTED WORK / 01—06</p>
+              <p className="eyebrow">SELECTED WORK</p>
               <h2>Built to be explored.</h2>
             </div>
             <p>
-              Six projects. Different challenges.
-              <br />
-              Source, decisions, and results.
+              Project demos, design decisions, and test results.
             </p>
           </div>
           <div className="project-grid">
@@ -137,7 +135,7 @@ export default function PortfolioHome() {
               <ProjectCard
                 key={project.title}
                 project={project}
-                lead={i === 0 || i === featured.length - 1}
+                lead={i === 0}
               />
             ))}
           </div>
