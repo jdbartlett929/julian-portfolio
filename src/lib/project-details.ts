@@ -13,22 +13,22 @@ export type CaseStudy = {
 };
 export const caseStudies: CaseStudy[] = [
   {
-    slug: "sourcetrail",
-    match: "SourceTrail",
+    slug: "starship-ai",
+    match: "Starship AI",
     label: "DOCUMENT RESEARCH / LOCAL AI",
     category: "AI / ML",
     result: "Cited findings and a downloadable task checklist",
     problem:
-      "Project decisions often span incident notes, design docs, and test plans. SourceTrail connects a question to relevant excerpts so readers can check the answer and decide what to do next.",
+      "Incident reports, design docs, and test plans can tell different parts of the same story. Starship AI brings the relevant passages into one workspace so readers can follow the answer back to the source.",
     approach: [
       "Visitors add text files, paste notes, or load a fictional bike-share outage. The app chunks the documents and ranks excerpts on the device.",
       "Qwen2.5 1.5B uses WebLLM in a WebGPU worker to propose search terms and draft findings and follow-up tasks from selected evidence.",
-      "The interactive map shows which search retrieved each excerpt. The brief and its checklist can be downloaded as Markdown with references.",
+      "The map shows which search retrieved each excerpt while the model drafts the brief. Visitors can inspect citations, reopen earlier runs, and download a Markdown checklist with references.",
     ],
     challenge:
       "A generated citation needs to point to an excerpt the reader can inspect. The app rejects missing or unknown excerpt IDs and lets readers open the source text to check whether it supports the claim.",
     outcome:
-      "The demo investigates a stale bike availability map across three fictional documents. Source search works immediately and visitors with WebGPU can opt into local generation, which requires an initial model download.",
+      "The demo investigates a stale bike-share map across three fictional documents. The full app is a static deployment, with optional WebGPU generation and no paid inference endpoint.",
     flow: ["Local documents", "Plan and search", "Evidence graph", "Brief and tasks"],
   },
   {

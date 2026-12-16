@@ -39,7 +39,7 @@ export function summarizeNote(note: KnowledgeNote, question: string) {
 }
 export function isPortfolioQuestion(input: string, previous = ""): boolean {
   return (
-    /\b(julian|bartlett|portfolio|projects?|experience|internship|education|degree|skills|contact|resume|hire|interview|taskforge|signaldock|vaultline|bax|queryscope|skyline|fileguard|sentinel|aegis|cloudqueue|atlas|streamvault|careerpilot|devboard|ledgerlens|neural relay|drone fire|stock predictor)\b/i.test(
+    /\b(julian|bartlett|portfolio|projects?|experience|internship|education|degree|skills|contact|resume|hire|interview|taskforge|signaldock|vaultline|bax|starship|queryscope|skyline|fileguard|sentinel|aegis|cloudqueue|atlas|streamvault|careerpilot|devboard|ledgerlens|neural relay|drone fire|stock predictor)\b/i.test(
       input,
     ) ||
     (/\b(it|its|that|this|those|them|his|he)\b/i.test(input) &&

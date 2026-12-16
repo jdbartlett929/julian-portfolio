@@ -21,6 +21,7 @@ export const metadata: Metadata = {
   description:
     "Julian Bartlett's software engineering portfolio featuring full-stack, AI, cloud, security, and computer-vision projects.",
   applicationName: "Julian Bartlett Portfolio",
+  icons: { icon: "/portfolio-icon.svg" },
   authors: [{ name: "Julian Bartlett" }],
   creator: "Julian Bartlett",
   openGraph: {

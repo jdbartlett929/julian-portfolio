@@ -1,5 +1,6 @@
 import { projects } from "./projects";
 import { caseStudies } from "./project-details";
+import { projectSite } from "./project-sites";
 import type { KnowledgeNote } from "./retrieval";
 export const knowledge: KnowledgeNote[] = [
   {
@@ -36,10 +37,8 @@ export const knowledge: KnowledgeNote[] = [
             " " +
             study.outcome
           : "") +
-        (p.live
-          ? " Demo: " + p.live
-          : ". Source code available; no public running backend is implied."),
-      url: study ? "/projects/" + study.slug : p.github,
+        " Project site: " + projectSite(p),
+      url: study ? "/projects/" + study.slug : projectSite(p),
     };
   }),
   {

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import Navbar from "@/components/Navbar";
 import BaxAI from "@/components/BaxAI";
 import { featured } from "@/lib/project-details";
+import { directDemo, projectSite } from "@/lib/project-sites";
 export function generateStaticParams() {
   return featured.map(({ study }) => ({ slug: study.slug }));
 }
@@ -17,6 +18,7 @@ export async function generateMetadata({
   return {
     title: item?.project.title || "Project",
     description: item?.project.description,
+    icons: item ? { icon: `${projectSite(item.project)}icon.png` } : undefined,
   };
 }
 export default async function ProjectPage({
@@ -47,16 +49,14 @@ export default async function ProjectPage({
           >
             Explore source ↗
           </a>
-          {project.live && (
-            <a
-              className="button button-outline"
-              href={project.live}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Open live demo ↗
-            </a>
-          )}
+          <a
+            className="button button-outline"
+            href={projectSite(project)}
+            target="_blank"
+            rel="noreferrer"
+          >
+            {directDemo(project) ? "Open live demo ↗" : "Open project site ↗"}
+          </a>
         </div>
         <div className="case-facts">
           <div>

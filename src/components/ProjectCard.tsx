@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { type Project } from "@/lib/projects";
 import { studyFor, categoryFor } from "@/lib/project-details";
+import { directDemo, projectSite } from "@/lib/project-sites";
 export default function ProjectCard({
   project,
   lead = false,
@@ -14,7 +15,7 @@ export default function ProjectCard({
     <article className={`project-card ${lead ? "project-lead" : ""}`}>
       <a
         href={
-          study ? `/projects/${study.slug}` : project.live || project.github
+          study ? `/projects/${study.slug}` : projectSite(project)
         }
         className="project-preview"
         aria-label={`Explore ${project.title}`}
@@ -48,11 +49,9 @@ export default function ProjectCard({
         </ul>
         <div className="project-links">
           {study && <Link href={`/projects/${study.slug}`}>Case study ↗</Link>}
-          {project.live && (
-            <a href={project.live} target="_blank" rel="noreferrer">
-              Live demo ↗
-            </a>
-          )}
+          <a href={projectSite(project)} target="_blank" rel="noreferrer">
+            {directDemo(project) ? "Live demo ↗" : "Project site ↗"}
+          </a>
           <a href={project.github} target="_blank" rel="noreferrer">
             GitHub ↗
           </a>

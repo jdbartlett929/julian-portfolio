@@ -21,11 +21,11 @@ Development and production builds automatically bundle the local AI worker. GitH
 
 The active app lives in root `app/`; shared UI and evidence live in `src/components/` and `src/lib/`. Update project entries in `src/lib/projects.ts` and case studies in `src/lib/project-details.ts`. Keep outcome statements tied to verified runs, and distinguish local demos from running cloud services.
 
-## Featured addition: QueryScope
+## Featured projects
 
-[Live SQL lab](https://queryscope-julian.vercel.app/) · [Source and tests](https://github.com/jdbartlett929/queryscope)
+[Starship AI](https://jdbartlett929.github.io/starship-ai/) researches documents locally and maps its sources to a cited brief. [QueryScope](https://jdbartlett929.github.io/queryscope/) runs SQLite in a browser worker and visualizes query plans and index experiments.
 
-QueryScope runs real SQLite in a browser worker, with deterministic sample data, query plans, index experiments, and CSV export. Its project card uses a screenshot of the working application.
+Project links use GitHub Pages. Server-backed demos can be opened from their project pages. The home portfolio remains on its existing Vercel deployment.
 
 ## Deployment
 
