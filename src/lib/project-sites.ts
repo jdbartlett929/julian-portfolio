@@ -8,9 +8,9 @@ export function projectSiteSlug(project: Project) {
 }
 
 export function projectSite(project: Project) {
-  return `${projectSiteRoot}/${projectSiteSlug(project)}/`;
+  return project.live ?? `${projectSiteRoot}/${projectSiteSlug(project)}/`;
 }
 
 export function directDemo(project: Project) {
-  return project.live === projectSite(project);
+  return Boolean(project.live);
 }

@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import Navbar from "@/components/Navbar";
 import BaxAI from "@/components/BaxAI";
 import { featured } from "@/lib/project-details";
-import { directDemo, projectSite } from "@/lib/project-sites";
+import { directDemo, projectSite, projectSiteRoot, projectSiteSlug } from "@/lib/project-sites";
 export function generateStaticParams() {
   return featured.map(({ study }) => ({ slug: study.slug }));
 }
@@ -18,7 +18,7 @@ export async function generateMetadata({
   return {
     title: item?.project.title || "Project",
     description: item?.project.description,
-    icons: item ? { icon: `${projectSite(item.project)}icon.png` } : undefined,
+    icons: item ? { icon: `${projectSiteRoot}/icons/${projectSiteSlug(item.project)}.png` } : undefined,
   };
 }
 export default async function ProjectPage({

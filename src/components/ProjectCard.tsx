@@ -14,9 +14,7 @@ export default function ProjectCard({
   return (
     <article className={`project-card ${lead ? "project-lead" : ""}`}>
       <a
-        href={
-          study ? `/projects/${study.slug}` : projectSite(project)
-        }
+        href={projectSite(project)}
         className="project-preview"
         aria-label={`Explore ${project.title}`}
       >

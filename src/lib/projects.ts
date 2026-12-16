@@ -76,6 +76,7 @@ export const projects: Project[] = [
   },
   {
     title: "Bax OS / Hobby Operating System",
+    live: "https://jdbartlett929.github.io/OS-Project/",
     description:
       "An educational x86_64 hobby operating system with a BIOS bootloader and freestanding C kernel, plus VGA, serial, interrupt, timer, keyboard, and shell code.",
     tech: ["C", "x86_64 Assembly", "Zig", "BIOS", "Kernel"],
@@ -84,6 +85,7 @@ export const projects: Project[] = [
   },
   {
     title: "Stock Market Predictor",
+    live: "https://jdbartlett929.github.io/stock-market-predictor/",
     description:
       "A full-stack machine-learning dashboard that uses historical AAPL data and a leakage-aware Random Forest model to predict next-day direction and compare it with a baseline.",
     tech: ["Next.js", "TypeScript", "Python", "scikit-learn", "Random Forest"],
@@ -92,6 +94,7 @@ export const projects: Project[] = [
   },
   {
     title: "LLM Regression Detection System",
+    live: "https://jdbartlett929.github.io/llm-regression-guard/",
     description:
       "A CI/CD evaluation platform that compares prompt and adapter changes against a golden dataset, generates reports, and blocks configured quality regressions.",
     tech: ["Next.js", "TypeScript", "Python", "GitHub Actions", "JSON Schema"],
@@ -100,6 +103,7 @@ export const projects: Project[] = [
   },
   {
     title: "Spending Tracker",
+    live: "https://jdbartlett929.github.io/spending-tracker/",
     description:
       "A privacy-focused financial dashboard that parses CSV statements in the browser, applies transparent categories, detects recurring charges, and visualizes spending.",
     tech: ["Next.js", "TypeScript", "React", "LocalStorage", "CSV"],
@@ -108,6 +112,7 @@ export const projects: Project[] = [
   },
   {
     title: "AI Job Search Agent",
+    live: "https://jdbartlett929.github.io/ai-product-lab/projects/job-search-agent/",
     description:
       "A recruiter-ready agent workflow that matches a resume to relevant openings, explains fit, and organizes application deadlines.",
     tech: ["Python", "Browserbase", "OpenAI", "PostgreSQL"],
@@ -117,6 +122,7 @@ export const projects: Project[] = [
   },
   {
     title: "AI GitHub Issue Agent",
+    live: "https://jdbartlett929.github.io/ai-product-lab/projects/github-issue-agent/",
     description:
       "An engineering agent that traces an issue through a repository, locates relevant files, proposes a fix, and prepares draft-PR checks.",
     tech: ["GitHub API", "Python", "OpenAI", "Docker"],
@@ -126,6 +132,7 @@ export const projects: Project[] = [
   },
   {
     title: "Personal MCP Assistant",
+    live: "https://jdbartlett929.github.io/ai-product-lab/projects/personal-mcp-assistant/",
     description:
       "A context-aware assistant that combines calendar and notes information through a transparent MCP-style tool workflow.",
     tech: ["TypeScript", "MCP SDK", "OpenAI", "PostgreSQL"],
@@ -135,6 +142,7 @@ export const projects: Project[] = [
   },
   {
     title: "Real-Time AI Interview Coach",
+    live: "https://jdbartlett929.github.io/ai-product-lab/projects/interview-coach/",
     description:
       "A voice-interview practice experience with adaptive follow-up questions, structured feedback, and a live communication scorecard.",
     tech: ["Realtime API", "WebRTC", "React", "FastAPI"],
@@ -144,6 +152,7 @@ export const projects: Project[] = [
   },
   {
     title: "Concert & Festival Finder",
+    live: "https://jdbartlett929.github.io/ai-product-lab/projects/concert-finder/",
     description:
       "A personalized live-events discovery tool with followed artists, saved shows, pricing, and calendar-ready plans.",
     tech: ["React", "Ticketmaster API", "Firebase"],
@@ -161,6 +170,7 @@ export const projects: Project[] = [
   },
   {
     title: "Neural Relay",
+    live: "https://jdbartlett929.github.io/neural-relay/",
     description:
       "A real-time LLM operations console with WebSocket streaming, model adapters, correlation IDs, telemetry, event tracing, heartbeats, and automatic reconnection.",
     tech: ["React", "TypeScript", "WebSockets", "Node.js", "LLM Systems"],
@@ -177,6 +187,7 @@ export const projects: Project[] = [
   },
   {
     title: "LedgerLens for Excel",
+    live: "https://jdbartlett929.github.io/ledgerlens-excel-addin/",
     description:
       "A finance-focused Microsoft Excel add-in with one-click formulas, credit analysis, chart generation, data cleanup, risk flags, and executive summaries.",
     tech: ["TypeScript", "React", "Office.js", "Excel API", "Vite"],
@@ -193,6 +204,7 @@ export const projects: Project[] = [
   },
   {
     title: "StreamVault",
+    live: "https://jdbartlett929.github.io/streamvault/",
     description:
       "Netflix-inspired streaming dashboard built with Next.js, TypeScript, and Tailwind CSS. Includes movie cover cards, a featured hero section, search, genre filtering, responsive design, and a watchlist feature.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "React"],
@@ -201,6 +213,7 @@ export const projects: Project[] = [
   },
   {
     title: "Task Tracker",
+    live: "https://jdbartlett929.github.io/task-tracker/",
     description:
       "Interactive task management demo where visitors can create, prioritize, filter, complete, and remove project tasks instantly.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "React"],
@@ -209,6 +222,7 @@ export const projects: Project[] = [
   },
   {
     title: "DevBoard",
+    live: "https://jdbartlett929.github.io/devboard/",
     description:
       "Interactive GitHub analytics dashboard built with Next.js, TypeScript, Tailwind CSS, GitHub API, and Recharts. Visualizes repository metrics, language usage, and developer activity through a modern dashboard interface.",
     tech: ["Next.js", "TypeScript", "GitHub API", "Recharts"],
@@ -217,6 +231,7 @@ export const projects: Project[] = [
   },
   {
     title: "CareerPilot",
+    live: "https://jdbartlett929.github.io/careerpilot/",
     description:
       "Interactive career dashboard for managing job applications, tracking interviews and offers, and analyzing resume keywords.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "React"],
@@ -225,6 +240,7 @@ export const projects: Project[] = [
   },
   {
     title: "Online Voting System",
+    live: "https://jdbartlett929.github.io/online-voting-system/",
     description:
       "A responsive fictional election platform with one-vote-per-browser demo logic and live results.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "React", "LocalStorage"],
@@ -233,6 +249,7 @@ export const projects: Project[] = [
   },
   {
     title: "CloudQueue",
+    live: "https://jdbartlett929.github.io/aws-cloudqueue/",
     description:
       "AWS serverless file-processing and operations dashboard with an event-driven S3, SQS, Lambda, DynamoDB, and CloudWatch architecture.",
     tech: ["AWS", "Next.js", "TypeScript", "Lambda", "S3", "SQS"],
@@ -241,6 +258,7 @@ export const projects: Project[] = [
   },
   {
     title: "Atlas Agent",
+    live: "https://jdbartlett929.github.io/atlas-agent/",
     description:
       "A no-key browser-local agent with conversational planning, text summarization, calculations, code-review tools, persistent history, and editable artifacts.",
     tech: ["Next.js", "TypeScript", "React", "Tailwind CSS", "LocalStorage"],
@@ -249,6 +267,7 @@ export const projects: Project[] = [
   },
   {
     title: "Aegis Command",
+    live: "https://jdbartlett929.github.io/aegis-command/",
     description:
       "An original cinematic voice assistant with 1,600 natural-language commands, speech recognition, spoken responses, timers, task automation, briefings, and decision analysis.",
     tech: ["Next.js", "TypeScript", "React", "Web Speech API", "Automation"],
