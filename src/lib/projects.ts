@@ -25,22 +25,22 @@ export const projects: Project[] = [
   {
     title: "Touchline Lab — Sports Video Analytics",
     description:
-      "Analyze sports footage with browser-based object detection and multi-object tracking. Review player movement, inspect tracks on the video, and export measurements for further analysis.",
-    tech: ["JavaScript", "TensorFlow.js", "Computer Vision", "Object Tracking", "Canvas"],
+      "Watch Orange County SC take on Oakland Roots. Follow the ball, isolate a player’s movement, or slow down a free kick and export the detections as CSV.",
+    tech: ["Python", "YOLOX", "ONNX Runtime", "TensorFlow.js", "JavaScript"],
     github: "https://github.com/jdbartlett929/touchline-lab",
     live: "https://jdbartlett929.github.io/touchline-lab/",
-    image: "/project-images/touchline-lab.png",
+    image: "/project-images/touchline-match.png",
     icon: "/project-icons/touchline-lab.svg",
     slug: "touchline-lab",
   },
   {
     title: "GestureDesk — Hand-Controlled Workspace",
     description:
-      "A camera-driven workspace that uses hand landmarks and gesture recognition to control an interactive canvas in real time. Includes a guided demo and direct input controls.",
+      "Trace a signer’s fingertip through a recorded video, then try drawing with a pinch using your camera or a local clip.",
     tech: ["JavaScript", "MediaPipe", "Hand Tracking", "Canvas", "Web APIs"],
     github: "https://github.com/jdbartlett929/gesture-desk",
     live: "https://jdbartlett929.github.io/gesture-desk/",
-    image: "/project-images/gesture-desk.png",
+    image: "/project-images/gesture-recording.png",
     icon: "/project-icons/gesture-desk.svg",
     slug: "gesture-desk",
   },

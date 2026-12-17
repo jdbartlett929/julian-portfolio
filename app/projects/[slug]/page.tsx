@@ -84,6 +84,20 @@ export default async function ProjectPage({
             />
           </div>
         )}
+        {slug === "touchline-lab" && (
+          <p className="small muted">
+            Match footage by <a href="https://www.youtube.com/watch?v=8GQVERPppJ4">BZFilms</a>
+            {" · "}<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>
+            {" · "}Trimmed, muted and resized with tracking overlays.
+          </p>
+        )}
+        {slug === "gesture-desk" && (
+          <p className="small muted">
+            <a href="https://commons.wikimedia.org/wiki/File:Alphabets_-_Ghanaian_Sign_Language.webm">
+              Ghanaian Sign Language footage by Uprising Man
+            </a> · CC0
+          </p>
+        )}
         <div className="case-sections">
           <section>
             <p className="eyebrow">01 / THE PROBLEM</p>
