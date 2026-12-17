@@ -5,6 +5,7 @@ export type Project = {
   github: string;
   live?: string;
   image?: string;
+  icon?: string;
   architecture?: string[];
   docs?: string;
   slug?: string;
@@ -20,6 +21,39 @@ export const projects: Project[] = [
     live: "https://jdbartlett929.github.io/starship-ai/",
     image: "/project-images/starship-ai.jpg",
     slug: "starship-ai",
+  },
+  {
+    title: "Touchline Lab — Sports Video Analytics",
+    description:
+      "Analyze sports footage with browser-based object detection and multi-object tracking. Review player movement, inspect tracks on the video, and export measurements for further analysis.",
+    tech: ["JavaScript", "TensorFlow.js", "Computer Vision", "Object Tracking", "Canvas"],
+    github: "https://github.com/jdbartlett929/touchline-lab",
+    live: "https://jdbartlett929.github.io/touchline-lab/",
+    image: "/project-images/touchline-lab.png",
+    icon: "/project-icons/touchline-lab.svg",
+    slug: "touchline-lab",
+  },
+  {
+    title: "GestureDesk — Hand-Controlled Workspace",
+    description:
+      "A camera-driven workspace that uses hand landmarks and gesture recognition to control an interactive canvas in real time. Includes a guided demo and direct input controls.",
+    tech: ["JavaScript", "MediaPipe", "Hand Tracking", "Canvas", "Web APIs"],
+    github: "https://github.com/jdbartlett929/gesture-desk",
+    live: "https://jdbartlett929.github.io/gesture-desk/",
+    image: "/project-images/gesture-desk.png",
+    icon: "/project-icons/gesture-desk.svg",
+    slug: "gesture-desk",
+  },
+  {
+    title: "ModelHarbor — Local AI Inference Gateway",
+    description:
+      "A self-hosted inference gateway for local language models with bounded concurrency, request routing, and operational metrics. Explore the scheduler through an interactive public demo or run the service with Ollama.",
+    tech: ["Python", "FastAPI", "Ollama", "CrewAI", "asyncio", "pytest"],
+    github: "https://github.com/jdbartlett929/model-harbor",
+    live: "https://jdbartlett929.github.io/model-harbor/",
+    image: "/project-images/model-harbor.png",
+    icon: "/project-icons/model-harbor.svg",
+    slug: "model-harbor",
   },
   {
     title: "QueryScope — SQL Performance Lab",

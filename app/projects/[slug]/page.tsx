@@ -18,7 +18,7 @@ export async function generateMetadata({
   return {
     title: item?.project.title || "Project",
     description: item?.project.description,
-    icons: item ? { icon: `${projectSiteRoot}/icons/${projectSiteSlug(item.project)}.png` } : undefined,
+    icons: item ? { icon: item.project.icon ?? `${projectSiteRoot}/icons/${projectSiteSlug(item.project)}.png` } : undefined,
   };
 }
 export default async function ProjectPage({

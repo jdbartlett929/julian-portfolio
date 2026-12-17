@@ -32,6 +32,63 @@ export const caseStudies: CaseStudy[] = [
     flow: ["Local documents", "Plan and search", "Evidence graph", "Brief and tasks"],
   },
   {
+    slug: "touchline-lab",
+    match: "Touchline Lab",
+    label: "COMPUTER VISION / SPORTS",
+    category: "AI / ML",
+    result: "100% identity retention in 24 synthetic crossing sequences",
+    problem:
+      "Reviewing sports footage by hand makes it difficult to compare player movement across a sequence of frames.",
+    approach: [
+      "Run a pretrained object detector on local video frames in the browser.",
+      "Associate detections across frames to construct player tracks and derive image-space movement measurements.",
+      "Inspect a repeatable sample sequence or analyze a local clip, then export track measurements for analysis.",
+    ],
+    challenge:
+      "Occlusion and camera movement can disrupt identity tracking. Image-space distances depend on the camera angle and require calibration before they can represent real-world speed.",
+    outcome:
+      "In a fixed synthetic benchmark, velocity-assisted tracking retained identities in 1,104/1,104 observations versus 528/1,104 for nearest-centroid tracking. A real detector also processed a generated WebM clip in Edge. The benchmark measures synthetic association, and real-match accuracy remains unevaluated.",
+    flow: ["Video frames", "Object detection", "Track association", "Movement analysis"],
+  },
+  {
+    slug: "gesture-desk",
+    match: "GestureDesk",
+    label: "COMPUTER VISION / INTERACTION",
+    category: "AI / ML",
+    result: "97 → 26 incorrect state frames in a synthetic benchmark",
+    problem:
+      "Camera-based interfaces need to translate noisy hand landmarks into deliberate, repeatable actions.",
+    approach: [
+      "Use MediaPipe hand tracking to estimate landmarks on the device.",
+      "Interpret landmark geometry through gesture classification and temporal state to control the workspace.",
+      "Provide direct input and a guided landmark demonstration for visitors without a camera.",
+    ],
+    challenge:
+      "Landmarks fluctuate when hands move rapidly, change angle, or leave the frame. Gesture state must handle missing observations and avoid accidental repeated actions.",
+    outcome:
+      "On 800 synthetic landmark frames, adding debounce and hysteresis reduced incorrect state frames from 97 to 26 and produced all 10 expected pen-down events. Browser tests exercised model initialization and inference on a simulated camera stream, pointer and keyboard drawing, replay, export, and denied-camera fallback.",
+    flow: ["Camera frames", "Hand landmarks", "Gesture state", "Workspace actions"],
+  },
+  {
+    slug: "model-harbor",
+    match: "ModelHarbor",
+    label: "AI INFRASTRUCTURE / INFERENCE",
+    category: "Systems",
+    result: "12/12 simulated requests · bounded inference concurrency",
+    problem:
+      "Local language models have limited compute resources, making request scheduling and model selection important for reliable inference.",
+    approach: [
+      "A Python service handles inference requests and connects to an Ollama server running on the same machine.",
+      "A bounded request scheduler controls concurrent inference and tracks request outcomes.",
+      "A monitoring interface exposes workload and response metrics. A browser simulation lets visitors explore scheduling without a running model server.",
+    ],
+    challenge:
+      "Model availability and response times vary. The gateway must handle failed or timed-out requests while protecting its execution capacity.",
+    outcome:
+      "The repository includes a runnable local service, a test provider, and an optional CrewAI workflow for inventory and workload reports. In a fixed 12-request simulation, p95 request latency fell from 6,882 ms with one worker to 3,642 ms with two. These are virtual workload measurements.",
+    flow: ["Inference requests", "Router + queue", "Local Ollama", "Metrics"],
+  },
+  {
     slug: "queryscope",
     match: "QueryScope",
     label: "NEW / DATABASE ENGINEERING",
